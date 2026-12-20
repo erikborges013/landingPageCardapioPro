@@ -1,218 +1,81 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Sistema de Delivery Completo e Cardápio Digital Interativo. Gerencie pedidos do WhatsApp, controle estoque e imprima comandas por apenas R$ 20/mês. Comece grátis!" />
-  <meta name="keywords"
-    content="sistema de delivery completo, cardápio digital, delivery whatsapp, gerenciar pedidos restaurante, taxa de entrega por bairro" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="theme-color" content="#101f1a" />
+  <meta name="description" content="Crie um cardápio digital com adicionais e acompanhe pedidos de entrega, retirada e balcão em um só painel. Conheça o Plus do CardápioPró Delivery." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="CardápioPró Delivery" />
+  <meta property="og:title" content="Cardápio digital e pedidos em um só painel | CardápioPró Delivery" />
+  <meta property="og:description" content="Seu cliente escolhe pelo link. Você organiza os pedidos, a entrega e a retirada no painel." />
+  <meta property="og:url" content="https://www.cardapioprodelivery.online/" />
+  <meta property="og:image" content="https://www.cardapioprodelivery.online/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="canonical" href="https://www.cardapioprodelivery.online/" />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="src/styles/main.css" />
-  <title>CardápioPró | Sistema de Delivery Completo e Cardápio Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <title>Cardápio digital e pedidos em um só painel | CardápioPró Delivery</title>
 </head>
-
 <body>
-  <!-- Header/Navigation -->
-  <header class="header">
-    <nav class="nav container">
-      <div class="logo">Cardápio<span>Pró</span></div>
-      <ul class="nav-links">
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#preços">Preços</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-      <a href="#preços" class="btn btn-secondary">Entrar</a>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="/" aria-label="CardápioPró Delivery, início"><span class="brand-mark" aria-hidden="true">C<span>+</span></span><span>Cardápio<span>Pró</span><small>DELIVERY</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#como-funciona">Como funciona</a><a href="#recursos">Recursos</a><a href="#precos">Preço</a><a href="#faq">Dúvidas</a>
+        <a class="nav-login" href="https://app.cardapioprodelivery.online/login">Já sou cliente <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
   </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section class="hero container">
-      <div class="hero-content">
-        <h1 class="hero-title">
-          Controle Total do seu Delivery: <br>
-          <span>Do Pedido no WhatsApp à Impressão na Cozinha.</span>
-        </h1>
-        <p class="hero-subtitle">
-          Gerencie pedidos em tempo real no PC ou Android, configure taxas por bairro e tenha seu cardápio digital
-          interativo. Comece grátis ou tenha acesso ilimitado por apenas <strong>R$ 20</strong>.
-        </p>
-        <div class="hero-actions">
-          <a href="#preços" class="btn btn-primary btn-large">Criar Meu Cardápio Agora</a>
-          <p class="trust-badge">⚡ Setup em menos de 5 minutos</p>
-        </div>
+  <main id="conteudo">
+    <section class="hero section-pad container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Cardápio digital + gestão de pedidos</p>
+        <h1 id="hero-title">Cardápio digital com <em>pedidos organizados</em> em um só painel.</h1>
+        <p class="hero-lead">Seu cliente escolhe os produtos e adicionais pelo link. Você acompanha os pedidos no painel e organiza entrega, retirada e balcão.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="https://app.cardapioprodelivery.online/cadastro">Criar minha conta <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="#demonstracao">Ver demonstração <span aria-hidden="true">↓</span></a></div>
+        <p class="hero-note">Criar conta não gera cobrança. O recebimento de pedidos é liberado após a contratação do Plus e a confirmação do pagamento.</p>
       </div>
-      <div class="hero-image">
-        <img src="/assets/mobile_menu.png" alt="Cardápio Digital Interativo no Celular" class="floating-img">
+      <div class="hero-visual" role="img" aria-label="Ilustração do fluxo: cliente escolhe pelo link, pedido chega ao painel e equipe acompanha o preparo">
+        <div class="visual-caption">DO LINK À OPERAÇÃO</div>
+        <div class="flow-tile"><span class="flow-number">01</span><span><strong>Cardápio pelo link</strong><small>Produtos, opções e adicionais</small></span><span class="flow-icon" aria-hidden="true">↗</span></div>
+        <div class="flow-connector" aria-hidden="true"></div>
+        <div class="flow-tile"><span class="flow-number">02</span><span><strong>Pedido no painel</strong><small>Itens e atendimento no mesmo lugar</small></span><span class="flow-icon" aria-hidden="true">↗</span></div>
+        <div class="flow-connector" aria-hidden="true"></div>
+        <div class="flow-tile"><span class="flow-number">03</span><span><strong>Equipe em movimento</strong><small>Da cozinha à entrega ou retirada</small></span><span class="flow-icon" aria-hidden="true">✓</span></div>
+        <div class="visual-footer"><span class="status-dot" aria-hidden="true"></span> Exemplo ilustrativo da jornada</div>
       </div>
     </section>
-
-    <!-- Panel Section (Destaque Operacional) -->
-    <section class="panel-showcase" id="painel">
-      <div class="container grid">
-        <div class="panel-image">
-          <img src="/assets/dashboard.png" alt="Painel Administrativo CardápioPró">
-        </div>
-        <div class="panel-text">
-          <h2 class="section-title">Muito mais que um link. Um <span>Gerenciador de Elite.</span></h2>
-          <p class="section-description">
-            Esqueça a bagunça do WhatsApp. Com o CardápioPró, você tem o controle operacional de um grande marketplace
-            por uma fração do preço.
-          </p>
-          <ul class="feature-list">
-            <li>
-              <div class="icon">🔔</div>
-              <div><strong>Alertas em Tempo Real:</strong> Nunca mais perca um pedido com avisos sonoros e visuais
-                instantâneos.</div>
-            </li>
-            <li>
-              <div class="icon">🖨️</div>
-              <div><strong>Impressão de Comandas:</strong> Envie o pedido direto para a cozinha com um clique (PC ou
-                Android).</div>
-            </li>
-            <li>
-              <div class="icon">🚫</div>
-              <div><strong>Controle de Estoque:</strong> Ative ou desative produtos que acabaram em segundos.</div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Grid de Funcionalidades -->
-    <section class="features" id="funcionalidades">
-      <div class="container">
-        <div class="text-center">
-          <h2 class="section-title">Tudo o que seu Delivery precisa para <span> escalar.</span></h2>
-        </div>
-        <div class="features-grid">
-          <div class="feature-card">
-            <div class="feature-icon">🔗</div>
-            <h3>Link e QR Code</h3>
-            <p>Seu cardápio acessível por link na bio ou QR Code impresso nas mesas.</p>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon">📄</div>
-            <h3>Gerador de PDF</h3>
-            <p>Gere versões em PDF do seu cardápio para envio rápido ou impressão.</p>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon">📍</div>
-            <h3>Taxas por Bairro</h3>
-            <p>Cálculo automático de entrega conforme a localização do cliente.</p>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon">📱</div>
-            <h3>Multi-plataforma</h3>
-            <p>Use no seu celular Android ou direto no navegador do seu computador.</p>
+    <div class="proof-strip"><div class="container proof-list"><span>Cardápio com adicionais</span><span aria-hidden="true">✦</span><span>Pedidos no painel</span><span aria-hidden="true">✦</span><span>Entrega, retirada e balcão</span></div></div>
+    <section class="section-pad demo-section" id="demonstracao" aria-labelledby="demo-title"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">VEJA COMO SE CONECTA</p><h2 id="demo-title">Um pedido, da escolha à cozinha.</h2></div><p>O cliente configura o item pelo cardápio. A equipe vê o mesmo pedido na operação, com os detalhes para preparar.</p></div>
+      <div class="demo-grid">
+        <div class="demo-card menu-demo"><div class="demo-card-head"><span class="step-pill">01 · CARDÁPIO</span><span class="sample-label">Exemplo ilustrativo</span></div>
+          <div class="phone-frame"><div class="phone-top"><span>Cardápio da casa</span><span aria-hidden="true">•••</span></div><div class="food-art" aria-hidden="true"><div class="plate"><span class="rice"></span><span class="beans"></span><span class="greens"></span><span class="protein"></span></div></div>
+            <div class="phone-content"><small>PRATOS DO DIA</small><h3>Marmita da casa</h3><p>Escolha o tamanho e os adicionais do seu prato.</p><div class="option-title">Tamanho <span>1 escolha</span></div><div class="selected-option">Média <span aria-hidden="true">✓</span></div><div class="option-title">Adicionais <span>Escolha de 1 a 5</span></div><div class="option-chips"><span>Ovo <b aria-hidden="true">✓</b></span><span>Queijo <b aria-hidden="true">✓</b></span></div><div class="phone-summary">Resumo: média + ovo + queijo</div></div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Tabela de Preços -->
-    <section class="pricing" id="preços">
-      <div class="container">
-        <div class="text-center">
-          <h2 class="section-title">Escolha o plano para o seu <span>sucesso.</span></h2>
+        <div class="demo-arrow" aria-hidden="true">→</div>
+        <div class="demo-card board-demo"><div class="demo-card-head"><span class="step-pill">02 · PAINEL</span><span class="sample-label">Mesmo pedido</span></div>
+          <div class="board-frame"><div class="board-top"><span class="board-brand">Operação <b>●</b></span><span>Exemplo de pedido</span></div><div class="board-stages"><span>Novos</span><span class="stage-active">Cozinha</span><span>Prontos</span><span>Na rua</span></div><div class="order-card"><div class="order-top"><strong>Pedido de exemplo</strong><span>Em preparo</span></div><p>1 × Marmita da casa</p><ul><li>Tamanho: média</li><li>Adicionais: ovo e queijo</li><li>Atendimento: entrega</li></ul><div class="order-footer"><span>Detalhes para a cozinha</span><span aria-hidden="true">↗</span></div></div><p class="board-footnote">As etapas variam conforme o tipo de atendimento e o pagamento.</p></div>
         </div>
-        <div class="pricing-grid">
-          <!-- Plano Free -->
-          <div class="pricing-card">
-            <div class="plan-name">Plano Free</div>
-            <div class="plan-price">R$ 0<span>/mês</span></div>
-            <p class="plan-desc">Ideal para quem está começando.</p>
-            <ul class="plan-features">
-              <li>Até 15 produtos</li>
-              <li>5 adicionais por item</li>
-              <li>Até 10 categorias</li>
-              <li>Pedidos via WhatsApp e E-mail</li>
-              <li class="disabled">Sem Painel em Tempo Real</li>
-            </ul>
-            <div class="plan-actions">
-              <a href="https://play.google.com/store/apps/details?id=app.vercel.cardapiodigital.twa"
-                class="btn btn-outline btn-sm">
-                <span>🤖</span> Google Play
-              </a>
-              <a href="https://cardapiodigital.vercel.app/" class="btn btn-outline btn-sm">
-                <span>🌐</span> Sistema Web
-              </a>
-            </div>
-          </div>
-
-          <!-- Plano Plus -->
-          <div class="pricing-card featured">
-            <div class="badge">MAIS POPULAR</div>
-            <div class="plan-name">Plano Plus</div>
-            <div class="plan-price">R$ 20,00<span>/mês</span></div>
-            <p class="plan-desc">A ferramenta dos profissionais.</p>
-            <ul class="plan-features">
-              <li><strong>Produtos ILIMITADOS</strong></li>
-              <li><strong>Categorias ILIMITADAS</strong></li>
-              <li><strong>Adicionais ILIMITADOS</strong></li>
-              <li>Painel de Pedidos em Tempo Real</li>
-              <li>Impressão de Comandas</li>
-              <li>Gerador de Cardápio em PDF</li>
-              <li>Suporte 24/7 Prioritário</li>
-            </ul>
-            <div class="plan-actions">
-              <a href="https://play.google.com/store/apps/details?id=app.vercel.cardapiodigital.twa"
-                class="btn btn-primary">
-                <span>🤖</span> Android App (Plus)
-              </a>
-              <a href="https://cardapiodigital.vercel.app/" class="btn btn-secondary">
-                <span>🌐</span> Acessar via Web
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="faq" id="faq">
-      <div class="container narrow">
-        <h2 class="section-title text-center">Dúvidas <span>Frequentes</span></h2>
-        <div class="faq-container">
-          <div class="faq-item">
-            <button class="faq-question">O sistema funciona no celular e no computador?</button>
-            <div class="faq-answer">
-              <p>Sim! O CardápioPró é totalmente responsivo. Você pode gerenciar sua loja pelo aplicativo Android ou por
-                qualquer navegador no PC/Mac.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">Como o cliente paga a taxa de entrega?</button>
-            <div class="faq-answer">
-              <p>O sistema calcula automaticamente a taxa baseada no bairro selecionado pelo cliente. O valor é somado
-                ao total do pedido que chega pronto para você no WhatsApp ou Painel.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">O que muda do plano gratuito para o Plus de R$ 20?</button>
-            <div class="faq-answer">
-              <p>O Plano Plus remove todos os limites de produtos e categorias, além de liberar o Painel em Tempo Real,
-                Impressão e o Gerador de PDF. É o investimento ideal para quem quer profissionalizar a operação.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+      </div><p class="demo-disclaimer">Demonstração visual. Não cria pedidos nem envia mensagens.</p>
+    </div></section>
+    <section class="section-pad steps-section" id="como-funciona" aria-labelledby="steps-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">COMECE COM CLAREZA</p><h2 id="steps-title">Da conta à primeira operação.</h2></div><p>O cadastro, a configuração e a liberação dos pedidos são etapas diferentes.</p></div><ol class="steps-grid"><li><span class="step-index">01</span><h3>Crie sua conta</h3><p>O cadastro não gera cobrança.</p></li><li><span class="step-index">02</span><h3>Configure a loja</h3><p>Cadastre produtos, adicionais, formas de atendimento e horários no painel.</p></li><li><span class="step-index">03</span><h3>Libere os pedidos</h3><p>Contrate o Plus. O recebimento começa após a confirmação do pagamento.</p></li></ol></div></section>
+    <section class="section-pad features-section" id="recursos" aria-labelledby="features-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">TUDO NA ROTINA DA LOJA</p><h2 id="features-title">O cardápio e a operação caminham juntos.</h2></div><p>Apresente os produtos pelo link e acompanhe o trabalho da equipe no painel.</p></div><div class="features-grid"><article class="feature-card"><span class="feature-icon" aria-hidden="true">▦</span><h3>Cardápio com opções</h3><p>Organize categorias, fotos, preços e grupos de adicionais com regras de escolha por produto.</p></article><article class="feature-card"><span class="feature-icon" aria-hidden="true">≡</span><h3>Fila de pedidos</h3><p>Acompanhe Novos, Cozinha, Prontos e Na rua, com as etapas aplicáveis a cada pedido.</p></article><article class="feature-card"><span class="feature-icon" aria-hidden="true">↗</span><h3>Entrega e retirada</h3><p>Configure modalidades de atendimento, horários e taxas conforme a operação da loja.</p></article><article class="feature-card"><span class="feature-icon" aria-hidden="true">◫</span><h3>Métricas para acompanhar</h3><p>Consulte acessos, pedidos concluídos, faturamento e ticket médio por período.</p></article></div><div class="secondary-features"><div><p class="eyebrow">TAMBÉM ATENDE NO SALÃO?</p><h3>Mais formas de organizar o dia a dia.</h3></div><p>Para balcão e mesas, o sistema oferece lançamento manual de pedidos, QR Code por mesa, comandas e caixa. O gerador de cardápio em PDF é um recurso complementar.</p></div></div></section>
+    <section class="section-pad pricing-section" id="precos" aria-labelledby="pricing-title"><div class="container pricing-layout"><div class="pricing-copy"><p class="eyebrow">PLANO PARA NOVOS LOJISTAS</p><h2 id="pricing-title">Um preço claro para começar.</h2><p>Crie a conta e configure sua loja sem cobrança no cadastro. Para receber pedidos pelo CardápioPró, contrate o Plus.</p><a class="text-link" href="https://app.cardapioprodelivery.online/conhecer">Conhecer as condições no aplicativo <span aria-hidden="true">↗</span></a></div><div class="pricing-card"><div class="pricing-top"><span>PLUS</span><span>Assinatura mensal</span></div><div class="price">R$ 49,90 <small>/mês</small></div><p>Para receber pedidos no painel após a confirmação do pagamento.</p><ul><li>Pedidos ilimitados</li><li>Cardápio sem anúncio do CardápioPró</li></ul><a class="btn btn-primary" href="https://app.cardapioprodelivery.online/cadastro">Criar minha conta <span aria-hidden="true">↗</span></a><small class="pricing-note">Confira as condições completas no momento da contratação.</small></div></div></section>
+    <section class="section-pad faq-section" id="faq" aria-labelledby="faq-title"><div class="container faq-layout"><div><p class="eyebrow">PERGUNTAS FREQUENTES</p><h2 id="faq-title">Sem dúvida no próximo passo.</h2><p>Entenda como funciona a conta, a assinatura e o pagamento dos pedidos.</p></div><div class="faq-list"><details><summary>Criar conta gera cobrança?</summary><p>Não. Você pode criar a conta e configurar sua loja pelo painel sem cobrança no cadastro. A assinatura Plus é necessária para receber pedidos.</p></details><details><summary>Quando começo a receber pedidos?</summary><p>Depois de contratar o Plus e ter o pagamento da assinatura confirmado.</p></details><details><summary>Preciso de WhatsApp para receber pedidos?</summary><p>Não. O cliente faz o pedido pelo link do cardápio e você acompanha no painel. O WhatsApp pode ser usado para compartilhar o cardápio e conversar com o cliente.</p></details><details><summary>O sistema processa Pix ou cartão dos pedidos?</summary><p>Não. A loja configura as formas de pagamento aceitas. O CardápioPró não processa o pagamento da comida; a cobrança da assinatura é separada.</p></details><details><summary>Funciona para entrega, retirada e mesa?</summary><p>Sim. A operação contempla delivery, retirada, balcão e mesas. Você configura as modalidades que atende.</p></details></div></div></section>
+    <section class="section-pad cta-section"><div class="container cta-panel"><div><p class="eyebrow">PRONTO PARA ORGANIZAR SEUS PEDIDOS?</p><h2>Comece pelo seu cardápio.</h2><p>Crie a conta, monte a loja no painel e conheça as condições do Plus antes de contratar.</p></div><a class="btn btn-light" href="https://app.cardapioprodelivery.online/cadastro">Criar minha conta <span aria-hidden="true">↗</span></a></div></section>
   </main>
-
-  <footer class="footer">
-    <div class="container text-center">
-      <p>&copy; 2026 CardápioPró Delivery. Todos os direitos reservados.</p>
-    </div>
-  </footer>
-
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand" href="/" aria-label="CardápioPró Delivery, início"><span class="brand-mark" aria-hidden="true">C<span>+</span></span><span>Cardápio<span>Pró</span><small>DELIVERY</small></span></a><p>Cardápio digital e pedidos organizados em um só painel.</p></div><div><strong>Explore</strong><a href="#demonstracao">Demonstração</a><a href="#recursos">Recursos</a><a href="/marmitarias/">Para marmitarias</a></div><div><strong>Acesse</strong><a href="https://app.cardapioprodelivery.online/cadastro">Criar conta</a><a href="https://app.cardapioprodelivery.online/login">Já sou cliente</a><a href="https://app.cardapioprodelivery.online/conhecer">Condições do Plus</a></div></div><div class="container footer-bottom"><span>© 2026 CardápioPró Delivery.</span><span>Este site apresenta o produto. Confira os termos no aplicativo antes de contratar.</span></div></footer>
   <script type="module" src="/src/main.ts"></script>
 </body>
-
 </html>
